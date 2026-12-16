@@ -1,0 +1,40 @@
+[package]
+name = "crenspire-pdf"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/crenspire/laravel-rust-pdf"
+description = "Generate PDFs from views in Laravel Rust applications, with headless Chrome, Gotenberg, or a fake for tests."
+keywords = ["laravel", "pdf", "chrome", "gotenberg", "html"]
+categories = ["web-programming", "text-processing"]
+readme = "README.md"
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "crenspire_pdf"
+
+[dependencies]
+# No framework features: the application provides the view engine, the queue connection, and the disks.
+laravel-rust = { version = "0.3", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+# Validates PDF_GOTENBERG_URL and builds the file:// URL that Chrome prints. The framework already depends on it.
+url = "2"
+
+[dev-dependencies]
+# The tests render `.html` views, which needs the MiniJinja engine.
+laravel-rust = { version = "0.3", default-features = false, features = ["minijinja"] }
+serde_json = "1"
+url = "2"
+
+[lints.rust]
+missing_debug_implementations = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+unwrap_used = "warn"
+return_self_not_must_use = "warn"
+missing_errors_doc = "warn"
+missing_panics_doc = "warn"
