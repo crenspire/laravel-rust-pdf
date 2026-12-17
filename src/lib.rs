@@ -47,7 +47,7 @@
 //! missing Chrome binary doesn't stop it: printing then fails with
 //! [`PdfError::ChromeNotFound`].
 //!
-//! This crate targets Laravel Rust 0.3, which is in beta, and may need changes when the framework
+//! This crate targets Laravel Rust 0.4, which is in beta, and may need changes when the framework
 //! releases breaking changes.
 
 #![deny(missing_docs)]

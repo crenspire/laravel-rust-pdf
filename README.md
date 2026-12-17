@@ -1,7 +1,7 @@
 # PDF
 
 <!-- crenspire:header -->
-![Laravel Rust 0.3](https://img.shields.io/badge/Laravel%20Rust-0.3-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Laravel Rust 0.4](https://img.shields.io/badge/Laravel%20Rust-0.4-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Also available for Laravel Go: [crenspire/laravel-go-pdf](https://github.com/crenspire/laravel-go-pdf).
 
@@ -11,7 +11,7 @@ Also available for Laravel Go: [crenspire/laravel-go-pdf](https://github.com/cre
 Generate PDFs from your views in [Laravel Rust](https://laravel.com/rust), in the spirit of `spatie/laravel-pdf` and `barryvdh/laravel-dompdf`. You write the document as an ordinary view, and a driver prints it with Chromium: either a headless Chrome on the same machine or a [Gotenberg](https://gotenberg.dev) server.
 
 > [!NOTE]
-> Laravel Rust is in beta. This crate targets `laravel-rust` 0.3 and may need changes when the framework releases breaking changes. It's the Rust counterpart of the [`crenspire/pdf`](https://github.com/crenspire/laravel-go-pdf) Go package, and reads the same environment variables.
+> Laravel Rust is in beta. This crate targets `laravel-rust` 0.4 and may need changes when the framework releases breaking changes. It's the Rust counterpart of the [`crenspire/pdf`](https://github.com/crenspire/laravel-go-pdf) Go package, and reads the same environment variables.
 
 - [Installation](#installation)
 - [Configuration](#configuration)

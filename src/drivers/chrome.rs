@@ -145,7 +145,7 @@ impl ChromeDriver {
         let html = inject_head(&document.html, &page_style(document));
         disk.put(&input, html).await.map_err(PdfError::Chrome)?;
 
-        // Laravel Rust 0.3 disks don't expose local paths, so they're built from the disk's root.
+        // Laravel Rust 0.4 disks don't expose local paths, so they're built from the disk's root.
         let local = |path: &str| -> Result<PathBuf, PdfError> { Ok(root.join(path)) };
         let input_path = local(&input)?;
         let output_path = local(&output)?;
